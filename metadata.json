@@ -1,0 +1,6 @@
+{
+  "name": "Mỗi Tuần 1 Luật",
+  "description": "Ứng dụng tự động hóa lập 4 biên bản Mỗi tuần một điều luật ra file Word (.docx) chuẩn mẫu đơn vị từ ảnh hoặc tệp hướng dẫn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
