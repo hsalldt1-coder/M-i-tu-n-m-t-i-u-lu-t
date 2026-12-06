@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan for the \"Mỗi Tuần Một Điều Luật\" Android application (Trung đoàn 2 - Sư đoàn 3 Sao Vàng), covering AI multimodal guidance extraction and missing-article research via Firebase AI Logic, deterministic military date & template rules, in-app preview/editing for 4 weekly reports, pure-Kotlin OOXML .docx and ZIP export, local Room offline storage, and a light command-office Material 3 design with military green and Sao Vàng gold accents.",
+  "updatedAt": "2026-12-05T07:57:24.406124056Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
